@@ -33,7 +33,14 @@ Gelukkig waren de problemen in de code redelijk snel opgelost waardoor wij aan d
 <img width="210" alt="image" src="https://user-images.githubusercontent.com/112857190/200818160-d4e07a0b-c9ca-4c21-9d23-8e1462488d6f.png">
 
 
+### Accessibility 
 
+Door code aan te passen hebben wij de score van onze pagina verhoogd naar 98%. Dit hebben wij gedaan door alt tags toe te voegen, contrast van tekst te verbeteren en van divjes buttons te maken. Doordat de divjes buttons zijn geworden kun je er nu ook door middel van tab doorheen. Je kunt nu zonder muis de volledige website gebruiken, 
+
+
+## Integreren
+
+Zoals gewoonlijk staat alles op GitHub. Met behulp van GitHub pages kan je de website openbaar maken. Thomas en ik kunnen ons werk ook combineren en samenvoegen doormiddel van GitHub desktop. Dit scheelt tijd en werk en is enorm handig. De versie beheer is ook van pas gekomen. Ik heb samen met Thomas de website een keer helemaal kapot gemaakt. Gelukkig worden alle versies bewaard en kan je makkelijk terug naar een oude versie waar alles het nog gewoon doet.
 
 
 
