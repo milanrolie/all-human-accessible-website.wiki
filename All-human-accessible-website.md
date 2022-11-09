@@ -35,7 +35,7 @@ Gelukkig waren de problemen in de code redelijk snel opgelost waardoor wij aan d
 
 ### Accessibility 
 
-Door code aan te passen hebben wij de score van onze pagina verhoogd naar 98%. Dit hebben wij gedaan door alt tags toe te voegen, contrast van tekst te verbeteren en van divjes buttons te maken. Doordat de divjes buttons zijn geworden kun je er nu ook door middel van tab doorheen. Je kunt nu zonder muis de volledige website gebruiken, 
+Door code aan te passen hebben wij de score van onze pagina verhoogd naar 98%. Dit hebben wij gedaan door alt tags toe te voegen, contrast van tekst te verbeteren en van divjes buttons te maken. Doordat de divjes buttons zijn geworden kun je er nu ook door middel van tab doorheen. Wat wij nog moeten aanpassen zijn de lettertype, de letters zijn op veel plekken te klein waardoor het niet goed leesbaar is. Dit is iets dat wij mee nemen in de volgende sprint. Je kunt nu zonder muis de volledige website gebruiken.
 
 
 ## Integreren
