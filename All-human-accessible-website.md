@@ -37,6 +37,9 @@ Gelukkig waren de problemen in de code redelijk snel opgelost waardoor wij aan d
 
 Door code aan te passen hebben wij de score van onze pagina verhoogd naar 98%. Dit hebben wij gedaan door alt tags toe te voegen, contrast van tekst te verbeteren en van divjes buttons te maken. Doordat de divjes buttons zijn geworden kun je er nu ook door middel van tab doorheen. Wat wij nog moeten aanpassen zijn de lettertype, de letters zijn op veel plekken te klein waardoor het niet goed leesbaar is. Dit is iets dat wij mee nemen in de volgende sprint. Je kunt nu zonder muis de volledige website gebruiken.
 
+## Testen
+Er zijn veel gastsprekers langsgekomen om hun verhaal te delen met ons. Hier heb onwijs veel van geleerd omdat ik in eerste instantie geen idee had voor wie ik mijn website accessible maakte. Door technieken te ontdekken heb ik websites kunnen testen. Ook heb ik tests gedaan met echte mensen waar je uiteindelijk toch het meeste informatie van krijgt. 
+
 
 ## Integreren
 
